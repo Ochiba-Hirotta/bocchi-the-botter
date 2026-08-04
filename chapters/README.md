@@ -28,3 +28,5 @@
 | S2-2 | `season2/ch02_minute_data_db/` | OANDA M5をSQLiteへ保存し、完全な三本だけをM15へ集約 |
 | S2-3 | `season2/ch03_orb_m15_retranslation/` | S2-2のcomplete M15でORBレンジを9:30–9:45 ETへ差し戻し、bid/ask別OHLCで検証 |
 | S2-4 | `season2/ch04_ict_order_blocks/` | 本家Month 04・二次sweep→MSS→FVGを同一条件で本走し、pin済みOSSとゾーン重なりを比較。row-free manifestで記事時点値を固定 |
+| S2-5 | `season2/ch05_ict_ob_secondary/` | 二次17分翻訳と三定義の比較。実行コードを持たず、S2-4と同じ一度の本走を正本として参照する |
+| S2-6 | `season2/ch06_knn_translation/` | TradingView公開のkNN指標（MPL-2.0）の中核を因果的なPythonへ翻訳し、書かれていない部分を事前凍結の自作ルールで補ってUSD_JPY M15で検証。選択された近傍の距離を測り、row-free manifestで記事時点値を固定 |

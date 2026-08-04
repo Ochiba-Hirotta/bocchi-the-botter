@@ -1,0 +1,40 @@
+bocchi-the-botter — reproduction code
+=====================================
+
+Third-party material
+--------------------
+
+`src/bocchi_the_botter_repro/season2/knn_ml.py` contains a translation and
+adaptation of:
+
+    "Machine Learning: kNN-based Strategy"
+    file:      scripts/096-ML-kNN-based-Strategy-(s).pine
+    author:    capissimo
+    licence:   Mozilla Public License 2.0
+    source:    https://github.com/capissimo/Pinescript-Laboratory
+    published: 2020-12-30 (TradingView)
+    sha256:    4fb53d0ed69388d87b09864a476e13c236038306a6ce066d98355e63ea5a462a
+
+What was changed
+----------------
+
+The Pine Script core (feature construction, label, running-maximum neighbour
+selection, persistent prediction buffer, signal state) was ported to Python and
+made causal: signals are evaluated on the closed bar and executed at the next
+bar's open, in response to the author's own "Signals ARE repainting" notice.
+Everything else in that file — ribbon, regime, pullback, grace window, stop,
+target, break-even, sizing — is original to this repository and is not part of
+the original work.
+
+Selecting file 096 out of the author's same-named series was this repository's
+own judgement, based on an exact title match. It is not an identification of
+which script any third party used.
+
+Licence
+-------
+
+`knn_ml.py` is offered under MPL-2.0, so that the derived portion carries the
+original licence. The full licence text is distributed with this repository as
+`LICENSE-MPL-2.0` (retrieved from https://www.mozilla.org/MPL/2.0/ unmodified).
+The remaining files in this repository are original work by the repository
+author.
